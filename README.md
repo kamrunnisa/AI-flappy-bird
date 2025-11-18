@@ -1,23 +1,25 @@
-[![Run on Repl.it](https://repl.it/badge/github/techwithtim/NEAT-Flappy-Bird)](https://repl.it/github/techwithtim/NEAT-Flappy-Bird)
-# NEAT-Flappy-Bird
-An AI that plays flappy bird! Using the NEAT python module.
+🐦 NEAT Flappy Bird AI
 
-# Instructions
-Simply run *flappy_bird.py* and watch an AI start training itself to play the game of flappy bird!
+An AI that learns to play Flappy Bird using the NEAT (NeuroEvolution of Augmenting Topologies) algorithm.
 
-# Video Tutorial
+🚀 Overview
 
-You can view on the details of this project here: https://www.youtube.com/watch?v=OGHA-elMrxI
+This project demonstrates how an artificial neural network can be evolved using the NEAT Python module to play Flappy Bird.
+The AI improves every generation, learning the perfect timing to jump and avoid pipes.
 
-# 💻 Launch Your Software Development Career Today!  
+▶️ How to Run the Project
+1️⃣ Install Requirements
 
-🎓 **No degree? No problem!** My program equips you with everything you need to break into tech and land an entry-level software development role.  
+Make sure you have Python installed.
+Then open terminal in the project folder and run:
 
-🚀 **Why Join?**  
-- 💼 **$70k+ starting salary potential**  
-- 🕐 **Self-paced:** Complete on your own time  
-- 🤑 **Affordable:** Low risk compared to expensive bootcamps or degrees
-- 🎯 **45,000+ job openings** in the market  
+pip install -r requirements.txt
 
-👉 **[Start your journey today!](https://techwithtim.net/dev)**  
-No experience needed—just your determination. Future-proof your career and unlock six-figure potential like many of our students have!  
+2️⃣ Run the Game
+
+Start the AI training by running:
+
+python flappy_bird.py
+
+
+The game window will open and the AI will begin learning automatically.
